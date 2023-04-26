@@ -1,4 +1,8 @@
 ## First steps
+Before starting to edit files it is important to enable file extensions, by default windows does not let you see them, for example a `file.txt` file, the `txt` does not come out by default and you only see `file`, that is just what we are going to do: 
+
+![file 1](https://user-images.githubusercontent.com/38696644/234616977-da5b72ec-d5bb-4521-8b6d-9ef1c2e22361.png)
+![file 2](https://user-images.githubusercontent.com/38696644/234616988-837dd3df-bd24-4637-bef8-55e02895c10c.png)
 
 1 - Create a new folder where you want to have the server <br>
 2 - Download the [script](https://github.com/rec0veryyy/BOIIIEasyServer/archive/refs/heads/main.zip) and move the .bat file to the folder you created before. <br>
@@ -10,11 +14,6 @@ Your server is now installed and we could edit it but before that it is time to 
 ❗Important: To have access to the client you must be a sponsor of the BOIII project created by [momo5502](https://github.com/momo5502/boiii) are 5€/$ and you can do it by [Patreon](https://www.patreon.com/xlabsproject) or by [Github Sponsor](https://github.com/sponsors/momo5502)
 
 ## Configure your server
-
-Before starting to edit files it is important to enable file extensions, by default windows does not let you see them, for example a `file.txt` file, the `txt` does not come out by default and you only see `file`, that is just what we are going to do: 
-
-![file 1](https://user-images.githubusercontent.com/38696644/234616977-da5b72ec-d5bb-4521-8b6d-9ef1c2e22361.png)
-![file 2](https://user-images.githubusercontent.com/38696644/234616988-837dd3df-bd24-4637-bef8-55e02895c10c.png)
 
 The server is in `BOIIUnrankedServer` Focus on this folder since it is where we have our server and where we will edit everything necessary.
 
