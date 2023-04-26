@@ -29,5 +29,5 @@ The first thing will be to have activated our firewall, then to configure the ru
 
 - The first one will be to allow our client boiii.exe, for it we give to new rule and 
 
-![1679502545218](https://user-images.githubusercontent.com/38696644/234577104-e3254ee1-cd9f-4094-9775-1058bc01ae6c.png | width=100)
+![1679502545218](https://user-images.githubusercontent.com/38696644/234577104-e3254ee1-cd9f-4094-9775-1058bc01ae6c.png)
 
