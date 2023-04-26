@@ -29,4 +29,4 @@ The first thing will be to have activated our firewall, then to configure the ru
 
 - The first rule is to allow the executable `boiii.exe` as a program, here are some images in case you get lost in the process.
 
-[[https://user-images.githubusercontent.com/38696644/234577104-e3254ee1-cd9f-4094-9775-1058bc01ae6c.png|width=650px]]
+[[https://user-images.githubusercontent.com/38696644/234577104-e3254ee1-cd9f-4094-9775-1058bc01ae6c.png|width=550px]]
