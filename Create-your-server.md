@@ -22,3 +22,5 @@ Once we have configured the port we save the file, close it and go to the `zone`
 Once we have edited all our settings that will have our server as the name of the server, maximum players, game mode, maps ... we can move to the most important thing that is to configure our firewall.
 
 ## Firewall Configuration
+
+This step is very important because if we do not configure our firewall correctly we will not have access to the server and other people will not be able to connect, and we do not want that, do we?
