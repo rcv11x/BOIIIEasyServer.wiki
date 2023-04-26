@@ -31,3 +31,5 @@ The first thing will be to have activated our firewall, then to configure the ru
 
 ![1679502545218](https://user-images.githubusercontent.com/38696644/234577104-e3254ee1-cd9f-4094-9775-1058bc01ae6c.png)
 
+<img src="https://user-images.githubusercontent.com/38696644/234577104-e3254ee1-cd9f-4094-9775-1058bc01ae6c.png" alt="alt text" width="650" height="250">
+
