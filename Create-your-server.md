@@ -11,11 +11,10 @@ Your server is now installed and we could edit it but before that it is time to 
 
 ## Configure your server
 
-Before starting to edit files it is important to enable file extensions, by default windows does not let you see them, for example a file.txt file, the `txt` does not come out by default and you only see file, that is just what we are going to do: 
+Before starting to edit files it is important to enable file extensions, by default windows does not let you see them, for example a `file.txt` file, the `txt` does not come out by default and you only see `file`, that is just what we are going to do: 
 
 ![file 1](https://user-images.githubusercontent.com/38696644/234616977-da5b72ec-d5bb-4521-8b6d-9ef1c2e22361.png)
 ![file 2](https://user-images.githubusercontent.com/38696644/234616988-837dd3df-bd24-4637-bef8-55e02895c10c.png)
-
 
 The server is in `BOIIUnrankedServer` Focus on this folder since it is where we have our server and where we will edit everything necessary.
 
