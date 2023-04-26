@@ -37,7 +37,7 @@ The first thing will be to have activated our firewall, then to configure the ru
 
 ![](https://user-images.githubusercontent.com/38696644/234612917-5ea15f5d-2991-49b5-92a9-47192d163172.png)
 [[https://user-images.githubusercontent.com/38696644/234577104-e3254ee1-cd9f-4094-9775-1058bc01ae6c.png|width=550px]]
-![6qg7NGO](https://user-images.githubusercontent.com/38696644/234617523-9f812513-df76-4e51-8726-ff96d9a496d1.png)
+![Screenshot_20230426_143635](https://user-images.githubusercontent.com/38696644/234618357-f7f9ed35-d731-443a-a971-f0ee69d292a1.png)
 ![hXhHkMZ (1)](https://user-images.githubusercontent.com/38696644/234617541-b2aeb8c6-dda8-4901-8dcd-50a64ce90b56.png)
 ![KsyDWfP (1)](https://user-images.githubusercontent.com/38696644/234617544-f15bc13f-fe1b-426b-8662-b14a0870e0f3.png)
 
