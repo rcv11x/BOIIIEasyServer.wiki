@@ -39,6 +39,7 @@ The first thing will be to have activated our firewall, then to configure the ru
 [[https://user-images.githubusercontent.com/38696644/234618357-f7f9ed35-d731-443a-a971-f0ee69d292a1.png|width=500px]]
 
 [[https://user-images.githubusercontent.com/38696644/234617541-b2aeb8c6-dda8-4901-8dcd-50a64ce90b56.png|width=600px]]
-[[https://user-images.githubusercontent.com/38696644/234617544-f15bc13f-fe1b-426b-8662-b14a0870e0f3.png|width=600px]]
+[[https://user-images.githubusercontent.com/38696644/234617544-f15bc13f-fe1b-426b-8662-b14a0870e0f3.png|width=600px]]<br>
 
+Finally we can put the name we want for example Boiii
 
