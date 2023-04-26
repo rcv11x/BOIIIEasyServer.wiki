@@ -27,7 +27,7 @@ This step is very important because if we do not configure our firewall correctl
 
 The first thing will be to have activated our firewall, then to configure the rules we must press the combination WIN + R and run the command `wf.msc`, once inside we must create 2 entry rules.
 
-- The first one will be to allow our client boiii.exe, for it we give to new rule and 
+- The first rule will be to allow the executable boiii.exe as a program.
 
 [[https://user-images.githubusercontent.com/38696644/234577104-e3254ee1-cd9f-4094-9775-1058bc01ae6c.png|width=500px]]
 
