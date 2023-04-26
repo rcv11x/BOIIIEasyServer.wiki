@@ -19,6 +19,6 @@ Once we have configured the port we save the file, close it and go to the `zone`
 - For dedicated multiplayer: `server.cfg`
 - For dedicated Zombies: `server_zm.cfg`
 
-Now we are going to see the most important configuration to change:
+Once we have edited all our settings that will have our server as the name of the server, maximum players, game mode, maps ... we can move to the most important thing that is to configure our firewall.
 
--
+## Firewall Configuration
