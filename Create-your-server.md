@@ -49,5 +49,4 @@ Finally we can put the name we want for example Boiii
 ❗Now you must open in your router the same port that you chose before because if you don't do it, other people will not be able to connect to your server and it will not be visible in the server list, remember that you must only open it by `UDP`.
 
 PD: thanks to Fry Ops for providing some images 👍🏼 <br>
-If you see the need to modify something in this wiki you can comment it and it will be updated 
-
+If you see the need to modify something in this wiki you can comment it and it will be updated
