@@ -4,3 +4,5 @@
 ### What is BOIIIEasyServer?
 
 This is a script written in batch that automates the process of installing a dedicated server for BOIII, it is responsible for downloading everything needed for the server to be ready to run but at the end requires a little hand by the user to edit the configuration to your liking as the server name, maximum user ... this we will see later.
+
+😄 Click [here](https://github.com/rec0veryyy/BOIIIEasyServer/wiki/Create-your-server) to start creating and setting up your server
