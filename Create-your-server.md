@@ -5,7 +5,7 @@
 3 - Run the script (Without Administrator)
 4 - Once the download and server installation process is finished close the window.
 
-Now that you have it installed it is time to configure/edit the server to your liking.
+Your server is now installed and we could edit it but before that it is time to download the boiii.exe client and move it to your server folder for example: `C:\UsersAdministrator\Desktop\Server\BOIII\UnrankedServer`
 
 
 ## Configure your server
