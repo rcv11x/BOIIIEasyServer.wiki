@@ -30,7 +30,7 @@ Once we have edited all our settings that will have our server as the name of th
 
 This step is very important because if we do not configure our firewall correctly we will not have access to our server and other people will not be able to connect, and we do not want that to happen, do we? 
 
-The first thing will be to have activated our firewall, then to configure the rules we must press the combination WIN + R and run the command `wf.msc`, once inside we must create 2 entry rules.
+The first thing will be to have activated our firewall, then to configure the rules we must press the combination `WIN + R` and run the command `wf.msc`, once inside we must create 2 entry rules.
 
 - The first rule is to allow the executable `boiii.exe` as a program, here are some images in case you get lost in the process.
 
