@@ -43,7 +43,7 @@ The first thing will be to have activated our firewall, then to configure the ru
 
 Finally we can put the name we want for example Boiii
 
-- Now we will do the same but instead of creating the rule to allow a program we will do it for a port, the steps are practically the same, we will choose `UDP` and in the box `Specific Ports` we will put the port that we put in the variable `GamePort`, finally we will choose the name that we want for example.... `Boiii UDP Ports`
+- Now we will do the same but instead of creating the rule to allow a program we will do it for a port, the steps are practically the same, we will choose `UDP` and in the box `Specific Ports` we will put the port that we put in the variable `GamePort`, finally we will choose the name and description that we want for example.... `Boiii UDP Ports`
 <br><br>
 
 ❗Now you must open in your router the same port that you chose before because if you don't do it, other people will not be able to connect to your server and it will not be visible in the server list, remember that you must only open it by `UDP`.
