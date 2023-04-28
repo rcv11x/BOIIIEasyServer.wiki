@@ -9,7 +9,7 @@ Before starting to edit files it is important to enable file extensions, by defa
 3 - Run the script (Without Administrator) <br>
 4 - Once the download and server installation process is finished close the window. <br>
 
-Your server is now installed and we could edit it but before that it is time to download the `boiii.exe` client and move it to your server folder for example: `C:\UsersAdministrator\Desktop\Server\BOIII\UnrankedServer` <br>
+Your server is now installed and we could edit it but before that it is time to download the `boiii.exe` client and move it to your server folder for example: `C:\UsersAdministrator\Desktop\Server\UnrankedServer` <br>
 
 ❗Important: To have access to the client you must be a sponsor of the BOIII project created by [momo5502](https://github.com/momo5502/boiii) are 5€/$ and you can do it by [Patreon](https://www.patreon.com/xlabsproject) or by [Github Sponsor](https://github.com/sponsors/momo5502)
 
