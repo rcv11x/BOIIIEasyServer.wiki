@@ -6,8 +6,9 @@ Before starting to edit files it is important to enable file extensions, by defa
 
 1 - Create a new folder where you want to have the server <br>
 2 - Download the [script](https://github.com/rec0veryyy/BOIIIEasyServer/archive/refs/heads/main.zip) and move the .bat file to the folder you created before. <br>
-3 - Run the script (Without Administrator) <br>
-4 - Once the download and server installation process is finished close the window. <br>
+3- Right click on the bat file and edit the `BOIIIServerInstallPath=` variable and put the path (after the `=`) where you want your server to be installed, then save the file <br>
+4 - Run the script (Without Administrator) <br>
+5 - Once the download and server installation process is finished close the window. <br>
 
 Your server is now installed and we could edit it but before that it is time to download the `boiii.exe` client and move it to your server folder for example: `C:\UsersAdministrator\Desktop\Server\UnrankedServer` <br>
 
